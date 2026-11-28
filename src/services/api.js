@@ -1,7 +1,7 @@
 import axios from "axios";
 
 const api = axios.create({
-    baseURL: import.meta.env.VITE_API_BASE_URL || "https://sp-backend-2-5jw2.onrender.com/api/",
+    baseURL: import.meta.env.VITE_API_BASE_URL,
     headers: {
         "Content-Type": "application/json",
     },
@@ -77,3 +77,6 @@ api.interceptors.response.use(
 );
 
 export default api;
+
+
+ 
